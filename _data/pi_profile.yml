@@ -9,6 +9,8 @@
 recognition:
   - when: "2027"
     what: "Associate Editor, IEEE International Conference on Robotics and Automation (ICRA)"
+  - when: "2026"
+    what: "Organizing committee, <a href=\"https://coralworkshop.github.io/\">CoRAL 2026: Workshop on Control, Robotics, Autonomy and Learning</a>, IISc, Bengaluru"
   - when: "2024"
     what: "Co-organizer, 3rd Workshop on Human-Interactive Robot Learning (HIRL), ACM/IEEE HRI"
   - when: "2023"
