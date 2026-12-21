@@ -327,6 +327,15 @@ permalink: /people/
       </div>
     </div>
     <div class="person-card">
+      <a href="https://www.kuka.com/en-in/products/robotics-systems/industrial-robots/lbr-iiwa" target="_blank" class="person-image-link">
+        <img src="/assets/img/people/kuka_lbr_iiwa.webp" alt="KUKA LBR iiwa"/>
+      </a>
+      <span class="name">KUKA LBR iiwa (&times;1)</span>
+      <div class="person-links">
+        <a href="https://www.kuka.com/en-in/products/robotics-systems/industrial-robots/lbr-iiwa" target="_blank" title="Website"><i class="fas fa-globe"></i></a>
+      </div>
+    </div>
+    <div class="person-card">
       <a href="https://global.agilex.ai/products/nero" target="_blank" class="person-image-link">
         <img src="/assets/img/people/agilex_nero.webp" alt="AgileX NERO"/>
       </a>
@@ -360,6 +369,15 @@ permalink: /people/
       <span class="name">Jackal UGV (&times;1)</span>
       <div class="person-links">
         <a href="https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/" target="_blank" title="Website"><i class="fas fa-globe"></i></a>
+      </div>
+    </div>
+    <div class="person-card">
+      <a href="https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/" target="_blank" class="person-image-link">
+        <img src="/assets/img/people/husky_ugv.webp" alt="Clearpath Husky UGV"/>
+      </a>
+      <span class="name">Husky UGV (&times;1)</span>
+      <div class="person-links">
+        <a href="https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/" target="_blank" title="Website"><i class="fas fa-globe"></i></a>
       </div>
     </div>
   </div>
