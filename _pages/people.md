@@ -161,7 +161,7 @@ permalink: /people/
         <a href="https://www.linkedin.com/in/sasidharalavala/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
       </div>
       <span class="name">Sasidhar Reddy Alavala</span>
-      <span class="role">Geometric World Models for Multimodal Robot Interaction</span>
+      <span class="role">Physically Grounded Robot Learning for Contact-Rich Manipulation</span>
     </div>
     <div class="person-card">
       <div class="person-image-link">

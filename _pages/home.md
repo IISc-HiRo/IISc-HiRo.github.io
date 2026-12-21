@@ -60,6 +60,9 @@ permalink: /
         <div class="funding-logo">
           <img src="/assets/img/logos/dst.jpg" alt="DST">
         </div>
+        <div class="funding-logo">
+          <img src="/assets/img/logos/fujitsu.svg" alt="Fujitsu Research">
+        </div>
         <!-- Duplicate for seamless loop -->
         <div class="funding-logo">
           <img src="/assets/img/logos/drdo.png" alt="DRDO">
@@ -81,6 +84,9 @@ permalink: /
         </div>
         <div class="funding-logo">
           <img src="/assets/img/logos/dst.jpg" alt="DST">
+        </div>
+        <div class="funding-logo">
+          <img src="/assets/img/logos/fujitsu.svg" alt="Fujitsu Research">
         </div>
       </div>
     </div>
