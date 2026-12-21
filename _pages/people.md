@@ -184,6 +184,53 @@ permalink: /people/
     </div>
   </div>
 
+  <h2>Research Staff</h2>
+  <div class="people-grid">
+    <div class="person-card">
+      <div class="person-image-link">
+        <img src="/assets/img/people/manthan_goyal.jpeg" alt="Manthan Goyal"/>
+      </div>
+      <div class="person-links">
+        <a href="https://www.linkedin.com/in/manthan-goyal-00a4601b7" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <span class="name">Manthan Goyal</span>
+      <span class="role">Research Associate</span>
+      <span class="topic">Interactive Robot Learning for Manipulation and HRI</span>
+    </div>
+    <div class="person-card">
+      <div class="person-image-link">
+        <img src="/assets/img/people/ahan_panda.jpg" alt="Ahan Panda"/>
+      </div>
+      <div class="person-links">
+        <a href="https://www.linkedin.com/in/ahan-panda-54a895242" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <span class="name">Ahan Panda</span>
+      <span class="role">Research Associate</span>
+      <span class="topic">Robust Imitation Learning from Imperfect Data</span>
+    </div>
+    <div class="person-card">
+      <div class="person-image-link">
+        <img src="/assets/img/people/rushikesh_jadhav.jpg" alt="Rushikesh Jadhav"/>
+      </div>
+      <div class="person-links">
+        <a href="https://www.linkedin.com/in/rushikesh-jadhav-05460b169/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <span class="name">Rushikesh Jadhav</span>
+      <span class="role">Research Associate</span>
+      <span class="topic">Predictive Preference Learning for Navigation</span>
+    </div>
+    <div class="person-card">
+      <div class="person-image-link">
+        <img src="/assets/img/people/ishita_chaudhary.jpg" alt="Ishita Chaudhary"/>
+      </div>
+      <div class="person-links">
+      </div>
+      <span class="name">Ishita Chaudhary</span>
+      <span class="role">Research Associate</span>
+      <span class="topic">Generalizing Robot Skills across Embodiments and Objects</span>
+    </div>
+  </div>
+
   <h2>MTech(R) &amp; MTech Students</h2>
   <div class="people-grid">
     <div class="person-card">
@@ -265,53 +312,6 @@ permalink: /people/
       <span class="name">Aryan Dahiya</span>
       <span class="role">MTech (ME)</span>
       <span class="topic">Learning-Based Navigation</span>
-    </div>
-  </div>
-
-  <h2>Research Staff</h2>
-  <div class="people-grid">
-    <div class="person-card">
-      <div class="person-image-link">
-        <img src="/assets/img/people/manthan_goyal.jpeg" alt="Manthan Goyal"/>
-      </div>
-      <div class="person-links">
-        <a href="https://www.linkedin.com/in/manthan-goyal-00a4601b7" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      </div>
-      <span class="name">Manthan Goyal</span>
-      <span class="role">Research Associate</span>
-      <span class="topic">Interactive Robot Learning for Manipulation and HRI</span>
-    </div>
-    <div class="person-card">
-      <div class="person-image-link">
-        <img src="/assets/img/people/ahan_panda.jpg" alt="Ahan Panda"/>
-      </div>
-      <div class="person-links">
-        <a href="https://www.linkedin.com/in/ahan-panda-54a895242" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      </div>
-      <span class="name">Ahan Panda</span>
-      <span class="role">Research Associate</span>
-      <span class="topic">Robust Imitation Learning from Imperfect Data</span>
-    </div>
-    <div class="person-card">
-      <div class="person-image-link">
-        <img src="/assets/img/people/rushikesh_jadhav.jpg" alt="Rushikesh Jadhav"/>
-      </div>
-      <div class="person-links">
-        <a href="https://www.linkedin.com/in/rushikesh-jadhav-05460b169/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      </div>
-      <span class="name">Rushikesh Jadhav</span>
-      <span class="role">Research Associate</span>
-      <span class="topic">Predictive Preference Learning for Navigation</span>
-    </div>
-    <div class="person-card">
-      <div class="person-image-link">
-        <img src="/assets/img/people/ishita_chaudhary.jpg" alt="Ishita Chaudhary"/>
-      </div>
-      <div class="person-links">
-      </div>
-      <span class="name">Ishita Chaudhary</span>
-      <span class="role">Research Associate</span>
-      <span class="topic">Generalizing Robot Skills across Embodiments and Objects</span>
     </div>
   </div>
 
