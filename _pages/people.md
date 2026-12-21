@@ -128,6 +128,16 @@ permalink: /people/
   <h2>PhD Students</h2>
   <div class="people-grid">
     <div class="person-card">
+      <div class="person-image-link">
+        <img src="/assets/img/people/basu_hela.jpg" alt="Basu Hela"/>
+      </div>
+      <div class="person-links">
+        <a href="https://www.linkedin.com/in/basu-hela-a51533159" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <span class="name">Basu Hela</span>
+      <span class="role">Foundation Models for Robotics</span>
+    </div>
+    <div class="person-card">
       <a href="https://varunibuereddy.github.io/" target="_blank" class="person-image-link">
         <img src="/assets/img/people/varuni_buereddy.jpeg" alt="Varuni Buereddy"/>
       </a>
@@ -138,18 +148,6 @@ permalink: /people/
       </div>
       <span class="name">Varuni Buereddy</span>
       <span class="role">Safety Critical Control, Formal Methods for Imitation Learning</span>
-    </div>
-    <div class="person-card">
-      <a href="https://mritunjoyh.github.io/" target="_blank" class="person-image-link">
-        <img src="/assets/img/people/mritunjoy_halder.jpeg" alt="Mritunjoy Halder"/>
-      </a>
-      <div class="person-links">
-        <a href="https://mritunjoyh.github.io/" target="_blank" title="Personal Page"><i class="fas fa-globe"></i></a>
-        <a href="https://scholar.google.com/citations?user=kl0CPgYAAAAJ&hl=en" target="_blank" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-        <a href="https://www.linkedin.com/in/mritunjoyh/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      </div>
-      <span class="name">Mritunjoy Halder</span>
-      <span class="role">Mobile Manipulation, Field and Space Robotics</span>
     </div>
     <div class="person-card">
       <a href="https://sasidharalavala.notion.site" target="_blank" class="person-image-link">
@@ -173,14 +171,16 @@ permalink: /people/
       <span class="role">Control Systems, Imitation Learning</span>
     </div>
     <div class="person-card">
-      <div class="person-image-link">
-        <img src="/assets/img/people/basu_hela.jpg" alt="Basu Hela"/>
-      </div>
+      <a href="https://mritunjoyh.github.io/" target="_blank" class="person-image-link">
+        <img src="/assets/img/people/mritunjoy_halder.jpeg" alt="Mritunjoy Halder"/>
+      </a>
       <div class="person-links">
-        <a href="https://www.linkedin.com/in/basu-hela-a51533159" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://mritunjoyh.github.io/" target="_blank" title="Personal Page"><i class="fas fa-globe"></i></a>
+        <a href="https://scholar.google.com/citations?user=kl0CPgYAAAAJ&hl=en" target="_blank" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+        <a href="https://www.linkedin.com/in/mritunjoyh/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
       </div>
-      <span class="name">Basu Hela</span>
-      <span class="role">Foundation Models for Robotics</span>
+      <span class="name">Mritunjoy Halder</span>
+      <span class="role">Mobile Manipulation, Field and Space Robotics</span>
     </div>
   </div>
 
